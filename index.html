@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Will you be my Valentine? 💋</title>
+    <link rel="icon" type="image/x-icon" href="public/heart.gif">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Handjet:wght@100..900&family=Tiny5&display=swap" rel="stylesheet">
+    <audio id="hoverSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+    <audio id="yesSound" src="https://www.soundjay.com/human/sounds/applause-01.mp3"></audio>
+    <audio id="noSound" src="https://www.soundjay.com/misc/sounds/fail-trombone-03.mp3"></audio>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>Will you be my Valentine? 💋</h1>
+    <img src="https://i.pinimg.com/originals/07/6d/a6/076da60f5b9569f2cc8cadee0e8c1992.gif" alt="Cute GIF" class="gif">
+    <div class="buttons">
+        <button id="yesBtn">YESS</button>
+        <button id="noBtn">NO!!</button>
+    </div>
+    <p id="responseText"></p>
+</div>
+<div id="loveLetter" class="love-letter hidden">
+  <h2>Happy Valentine’s Day, My Love 💕</h2>
+  <p>
+    My love, today is all about us. About the love we share and the beautiful connection between our hearts.
+    What we have is rare, and I feel it every time I think about you.
+    <br><br>
+    You’re my favorite person, my safe place, and honestly my best decision.
+    Your smile fixes my mood, your presence calms my mind,
+    and just being with you makes everything feel right.
+    <br><br>
+    Loving you feels effortless, like it’s exactly where I’m supposed to be.
+    Every laugh, every moment, every memory with you is something I’ll always keep.
+    <br><br>
+    So yeah… thank you for being my Valentine,
+    not just today, but every single day.
+    I’m lucky to have you, and I love you more than you’ll ever know.
+  </p>
+</div>
+
+<canvas id="heartsCanvas"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
